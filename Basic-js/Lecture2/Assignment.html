@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If Else Task</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    let num = -10;
+    if (num > 0) {
+        console.log("This is Positive Number");
+    } else if (num < 0) {
+        console.log("This is Negative Number");
+    } else {
+        console.log("This is 0")
+    }
+</script>
+<script>
+    let mark = 76;
+
+    if (mark >= 90) {
+        console.log("Your Pass With A Grade");
+    } else if (mark >= 75) {
+        console.log("You Pass With B Grade");
+    } else if (mark >= 35) {
+        console.log("You Pass");
+    } else {
+        console.log("Your Fail");
+    }
+</script>
+
+<script>
+    let temp = 9;
+
+    if (temp >= 40) {
+        console.log("very Hot");
+    } else if (temp >= 30) {
+        console.log("Hot");
+    } else if (temp >= 20) {
+        console.log("Normal");
+    } else {
+        console.log("cold");
+    }
+</script>
+
+<script>
+    let signal = "Black";
+
+    if (signal === "red") {
+        console.log("Stop");
+    } else if (signal === "yellow") {
+        console.log("Ready")
+    } else if (signal === "green") {
+        console.log("Go");
+    } else {
+        console.log("Invalid Signal");
+    }
+</script>
+
+<script>
+    let balance = 4000;
+    let withdraw = 5000;
+
+    if (withdraw > balance) {
+        console.log("Insufficient Balance");
+    } else if (withdraw === 0) {
+        console.log("Invalid Amount");
+    } else {
+        console.log("withdrawal Successful")
+    }
+</script>
+
+<script>
+    let age = 61;
+
+    if (age < 5) {
+        console.log("Free Ticket");
+    } else if (age < 18) {
+        console.log("Child Ticket");
+    } else if (age < 60) {
+        console.log("Adult Ticket");
+    } else {
+        console.log("Senior Citizen Ticket");
+    }
+</script>
+
+<script>
+    let agee = 22;
+    let hasticket = true;
+
+    if (agee >= 18 && hasticket == true) {
+        console.log("Entry Allowed");
+    } else {
+        console.log("Not Allowed");
+    }
+</script>
+
+<script>
+    let isStudent = false;
+    let isSeniorCitizen = true;
+
+    if (isStudent === true || isSeniorCitizen === true) {
+        console.log("Discount Available");
+    } else {
+        console.log("No Discount Available");
+    }
+</script>
+<script>
+    let agenumber = 27;
+    let country = "India";
+
+    if (agenumber >= 18 && country === "India") {
+        console.log("Eligable to Vote");
+    } else {
+        console.log("Not Eligable to Vote");
+    }
+</script>
+
+<script>
+    let isEmployee = false;
+    let isManager = true;
+
+    if (isEmployee === true || isManager === false) {
+        console.log("Access Granted");
+    } else {
+        console.log("Access Denied");
+    }
+</script>
+<script>
+    let userName = "admin";
+    let Password = "1234";
+    let otp = false;
+
+    if (userName === "admin" && Password === "1234" && otp === true) {
+        console.log("Login Sucessful");
+    }
+    else if (userName !== "admin") {
+        console.log("Invalid Username");
+    }
+    else if (Password !== "1234") {
+        console.log("Invalid Password");
+    }
+    else if (otp !== true) {
+        console.log("OTP Verification Failed");
+    }
+</script>
+<script>
+    let agecount = 22;
+    let hasTicket = true;
+    let isVIP = false;
+
+    if (isVIP === false || (agecount >= 18 && hasTicket === true)) {
+        console.log("Entry Allowed");
+    } else {
+        console.log("Entry Denied");
+    }
+</script>
+<script>
+    let isAdmin = false;
+    let isEditor = true;
+    let isBlocked = false;
+
+    if ((isAdmin === true || isEditor === true) && isBlocked === false) {
+        console.log("Access Granted");
+    } else {
+        console.log("Access Denied");
+    }
+</script>
+
+<script>
+    let attendance = 80;
+    let feesPaid = false;
+
+    if (attendance >= 75 && feesPaid === true) {
+        console.log("Eligable for Exam");
+    } else if (attendance < 75) {
+        console.log("Low Attendance");
+    } else if (feesPaid !== true) {
+        console.log("Fees Pending");
+    }
+</script>
+
+<script>
+    let limit = 18;
+    let parentPermission = true;
+
+    if (limit >= 18) {
+        console.log("Access Allowed")
+    } else if (limit < 18 && parentPermission === true) {
+        console.log("Limited Access")
+    } else {
+        console.log("Access Denied");
+    }
+</script>
+<script>
+    let isLoggedIn = false;
+    let hasNotification = false;
+
+    if (isLoggedIn === true && hasNotification === true) {
+        console.log("Show notification");
+    } else if (isLoggedIn === true || hasNotification !== false) {
+        console.log("No New notification");
+    } else {
+        console.log("Please Login");
+    }
+</script>
+<script>
+    let hasTickets = true;
+    let trainTime = "On Time";
+
+    if (hasTickets === true && trainTime === "On Time") {
+        console.log("Board Train");
+    } else if (hasTickets !== true) {
+        console.log("Buy Ticket");
+    } else {
+        console.log("Wait for Train");
+    }
+</script>
+
+</html>

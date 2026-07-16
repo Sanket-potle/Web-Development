@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test</title>
+</head>
+
+<body>
+  <input type="number" id="num">
+  <button onclick="oev()">Check</button>
+  <h2 id="result"></h2>
+  <script>
+    function oev() {
+      let num = Number(document.getElementById("num").value);
+      if (num % 2 === 0) {
+        document.getElementById("result").innerHTML = "This is even Number"
+      }
+      else {
+        document.getElementById("result").innerHTML = "This is odd Number"
+      }
+    }
+
+  </script>
+  <script>
+    let array1 = [1, 2, 3, 4, 5];
+    let array2 = [6, 7, 8, 9, 10];
+
+    const newarray = ([...array1, ...array2])
+    console.log('New Array:', newarray);
+  </script>
+  <script>
+    const number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    // document.write(number)
+    let result = number.map((num) => num * num)
+    joinresult = result.join(", ")
+    document.write(joinresult)
+  </script>
+
+  <script>
+    let a = 10;
+    let b = 2;
+    console.log(a / b);
+    console.log(1 - "2" - 3);
+  </script>
+  <script>
+    const person = {
+      name: "Sanket",
+      age: 25,
+      greet: function () {
+        return `My name is ${this.name} and I am ${this.age} years old.`;
+      }
+    };
+
+    console.log(person.greet()); // Hello!
+  </script>
+
+</body>
+
+</html>
